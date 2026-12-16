@@ -781,6 +781,41 @@ export default function App() {
 
       {!isBacking && (
         <>
+          <button
+            type="button"
+            className="back-btn"
+            onClick={goBack}
+            aria-label="back"
+            style={{
+              position: "fixed",
+              top: "max(12px, env(safe-area-inset-top, 0px))",
+              left: "max(12px, env(safe-area-inset-left, 0px))",
+              zIndex: 30,
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              minWidth: 44,
+              minHeight: 44,
+              padding: "10px 12px",
+              margin: 0,
+              background: "transparent",
+              border: "none",
+              borderRadius: 0,
+              color: "rgba(220, 190, 220, 0.42)",
+              fontSize: "clamp(12px, 2.4vw, 14px)",
+              fontWeight: 300,
+              cursor: "pointer",
+              letterSpacing: "0.06em",
+              backdropFilter: "none",
+              transition: "color 0.25s ease",
+              outline: "none",
+              fontFamily: "inherit",
+              WebkitTapHighlightColor: "transparent",
+            }}
+          >
+            ← back
+          </button>
+
           <div
             style={{
               position: "absolute",
@@ -886,28 +921,6 @@ export default function App() {
             >
               Release as a bubble
             </button>
-
-            <button
-              type="button"
-              className="back-btn"
-              onClick={goBack}
-              style={{
-                background: "transparent",
-                border: "1px solid rgba(220,190,220,0.28)",
-                borderRadius: "999px",
-                color: "rgba(220,190,220,0.55)",
-                fontSize: "clamp(10px, 2.2vw, 12px)",
-                padding: "6px 22px",
-                cursor: "pointer",
-                letterSpacing: "0.12em",
-                backdropFilter: "blur(6px)",
-                transition: "all 0.25s ease",
-                outline: "none",
-                fontFamily: "inherit",
-              }}
-            >
-              back
-            </button>
           </div>
         </>
       )}
@@ -932,7 +945,8 @@ export default function App() {
         textarea::placeholder { color: rgba(255,255,255,0.9); }
         textarea:focus { border-color: rgba(220,190,220,0.5); background: rgba(255,255,255,0.07); }
         button:hover:not(.back-btn) { background: rgba(180,120,180,0.35) !important; border-color: rgba(220,190,220,0.65) !important; }
-        button.back-btn:hover { background: rgba(220,190,220,0.1) !important; border-color: rgba(220,190,220,0.45) !important; color: rgba(240,230,240,0.75) !important; }
+        button.back-btn:hover { color: rgba(240,230,240,0.62) !important; }
+        button.back-btn:focus-visible { outline: 1px solid rgba(220,190,220,0.35); outline-offset: 2px; }
       `}</style>
     </div>
   );

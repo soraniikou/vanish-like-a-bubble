@@ -11,7 +11,7 @@
 ![awa3](./%61%77%61%33%2e%70%6e%67)
 ![Love yourself](loveyourself.png)
 
-![スクリーンショット](スクリーンショット%202026-12-17%20073113.png)
+
 
 
 # React + Vite
